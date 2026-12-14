@@ -35,6 +35,10 @@ o.window(
   { float = true, pin = true, center = true }
 )
 
+-- herdr-app: tag as terminal so Omarchy's universal clipboard shortcuts
+-- (SUPER+C/V/X) send Shift+Insert/Ctrl+Insert instead of Ctrl+C/V.
+o.window("herdr-app", { tag = "+terminal" })
+
 -- Agent evidence runs (spikes / measurement loops): their throwaway windows
 -- land in a hidden special workspace so iterate-and-measure loops never flash
 -- on the owner's desktop (same intent as the capture harness's runtime dispatch).
