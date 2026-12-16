@@ -28,6 +28,10 @@ require("default.hypr.toggles")
 -- Add any other personal Hyprland configuration below.
 -- o.window("qemu", { workspace = "5" })
 
+-- Steam: tile the main window instead of Omarchy's default floating 1100x700.
+-- Dialogs (Special Offers, Friends List) keep their float/size rules.
+o.window({ class = "steam", title = "Steam" }, { float = false })
+
 -- capture-viewer (~/.local/bin/capture-viewer): agent-made captures shown to
 -- the owner for review; float + pin + center so it pops over any workspace.
 o.window(
