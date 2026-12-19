@@ -34,7 +34,3 @@ o.bind("SUPER + SHIFT + S", "Screenshot", "omarchy screenshot")
 -- o.bind("SUPER + PERIOD", nil, "omarchy-shell shell toggle omarchy.emojis")
 
 
-
--- omarchy-liquid-glass >>>
-o.bind("SUPER + CTRL + G", "Glass Tuner", "python3 /home/daniheras/.local/share/omarchy-liquid-glass/tuner/tuner.py")
--- <<< omarchy-liquid-glass
